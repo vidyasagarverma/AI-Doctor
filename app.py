@@ -88,7 +88,7 @@ if user_input in list:
 else:
     output=generate_reply(user_input)
     #store the output
-    st.text_area(label =":blue[AI-Healthcare]",value=output,height="100")
+    st.text_area(label =":blue[AI-Healthcare]",value=output,height=100)
     
     
 for chat in st.session_state.history:
