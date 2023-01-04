@@ -82,7 +82,7 @@ def get_text():
 import random
 user_input =get_text()
 list=["hi","Hello","Hi"]
-response=["Welcome to AI-Healthcare.How may I help you?","I am good :sunglasses:"]
+response=["Welcome to AI-Healthcare.How may I help you?","I am good 😎. How may I assist you?"]
 if user_input in list:
     output=random.choice(response)
     st.text_area(label ="",value=output,height=None)
