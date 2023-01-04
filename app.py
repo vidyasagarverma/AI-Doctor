@@ -76,7 +76,7 @@ st.title(":blue[AI-Doctor]")
     
 def get_text():
     my_form = st.form(key = "form1")
-    input_text=my_form.text_input("Chatbot for the Elderly and Disabled")  
+    input_text=my_form.text_input(":blue[Chatbot for the Elderly and Disabled]", key="input_text")  
     submit = my_form.form_submit_button(label = "Submit")
     return input_text
 
