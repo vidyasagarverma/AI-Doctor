@@ -70,7 +70,7 @@ st.markdown(page_bg_img, unsafe_allow_html=True)
 if "history" not in st.session_state:
     st.session_state.history = []
 
-st.title(":blue[AI-HealthCare]")
+st.title(":blue[AI-HealthCare] 👩‍⚕️🩺💉🩹🧑🏾‍⚕️🩸💊👨‍⚕️")
 
 
     
@@ -86,7 +86,7 @@ if user_input:
     output=generate_reply(user_input)
     #store the output
     
-    st.write('AI-Healthcare_:blue[output]")
+    st.write('AI-Healthcare_:"output)
 
     
 for chat in st.session_state.history:
