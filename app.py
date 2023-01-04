@@ -85,8 +85,8 @@ user_input =get_text()
 if user_input:
     output=generate_reply(user_input)
     #store the output
-   
-    st.session_state.history.append({"message": output, "is_user": False})
+    
+    st.write('AI-Healthcare:', output)
 
     
 for chat in st.session_state.history:
