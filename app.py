@@ -81,8 +81,10 @@ def get_text():
     return input_text
 
 user_input =get_text()
-
-if user_input:
+list=["hi","Hello","Hi"]
+if user_input in list:
+    st.write("AI-Healthcare","Welcome to AI-Healthcare.How may I help you?"
+else:
     output=generate_reply(user_input)
     #store the output
     
