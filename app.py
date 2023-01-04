@@ -77,16 +77,13 @@ st.title(":blue[AI-HealthCare]")
 def get_text():
     my_form = st.form(key = "form1")
     input_text=my_form.text_input(":blue[Chatbot for the Elderly and Disabled]", key="input_text")
-    if input_text=="Hi":
-        submit = my_form.form_submit_button(label = "Submit")
-        return "Welcome to AI-Healthcare. How may i help you?"
-         
-    else:
-        submit = my_form.form_submit_button(label = "Submit")
-        return input_text
+    submit = my_form.form_submit_button(label = "Submit")
+     return input_text
 
 user_input =get_text()
-if user_input:
+if user_input=="Hi":
+    print("Welcome to AI-Healthcare. How may i help you?)
+else:
     output=generate_reply(user_input)
     #store the output
     st.session_state.history.append({"message": user_input, "is_user": True })
