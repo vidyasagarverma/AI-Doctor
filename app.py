@@ -83,13 +83,13 @@ def get_text():
 user_input =get_text()
 list=["hi","Hello","Hi"]
 if user_input in list:
-    st.write(':green[AI-Healthcare]',"Welcome to AI-Healthcare.How may I help you?")
+    output=':green[AI-Healthcare]',"Welcome to AI-Healthcare.How may I help you?"
+    st.text_area(label =":green[AI-Healthcare]",value=output, height =100)
 else:
     output=generate_reply(user_input)
     #store the output
+    st.text_area(label =":green[AI-Healthcare]",value=output, height =100)
     
-    st.write(':green[AI-Healthcare]',output)
-
     
 for chat in st.session_state.history:
     message(**chat)  # unpacking
