@@ -84,11 +84,11 @@ user_input =get_text()
 list=["hi","Hello","Hi"]
 if user_input in list:
     output="Welcome to AI-Healthcare.How may I help you?"
-    st.text_area(label =":blue[AI-Healthcare]",value=output,height=30))
+    st.text_area(label ="",value=output,height=30)
 else:
     output=generate_reply(user_input)
     #store the output
-    st.text_area(label =":blue[AI-Healthcare]",value=output,height=30)
+    st.text_area(label ="",value=output,height=30)
     
     
 for chat in st.session_state.history:
