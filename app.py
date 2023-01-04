@@ -78,9 +78,11 @@ def get_text():
     my_form = st.form(key = "form1")
     input_text=my_form.text_input(":blue[Chatbot for the Elderly and Disabled]", key="input_text")
     if input_text=="Hi":
+        submit = my_form.form_submit_button(label = "Submit")
         return "Welcome to AI-Healthcare. How may i help you?"
-         submit = my_form.form_submit_button(label = "Submit")
+         
     else:
+        submit = my_form.form_submit_button(label = "Submit")
         return input_text
 
 user_input =get_text()
