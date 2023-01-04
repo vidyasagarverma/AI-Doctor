@@ -70,7 +70,7 @@ st.markdown(page_bg_img, unsafe_allow_html=True)
 if "history" not in st.session_state:
     st.session_state.history = []
 
-st.title(":blue[AI-HealthCare] 👩‍⚕️")
+st.title(":blue[Omdena-HealthCare] 👩‍⚕️")
 
 
     
@@ -79,11 +79,12 @@ def get_text():
     input_text=my_form.text_input(":blue[Chatbot for the Elderly and Disabled]", key="input_text")
     submit = my_form.form_submit_button(label = "Submit")
     return input_text
-
+import random
 user_input =get_text()
 list=["hi","Hello","Hi"]
+response=["Welcome to AI-Healthcare.How may I help you?","I am good :sunglasses:"]
 if user_input in list:
-    output="Welcome to AI-Healthcare.How may I help you?"
+    output=random.choice(response)
     st.text_area(label ="",value=output,height=None)
 else:
     output=generate_reply(user_input)
