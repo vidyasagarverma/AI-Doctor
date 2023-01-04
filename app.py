@@ -83,7 +83,7 @@ def get_text():
 user_input =get_text()
 list=["hi","Hello","Hi"]
 if user_input in list:
-    output=':green[AI-Healthcare]',"Welcome to AI-Healthcare.How may I help you?"
+    output="Welcome to AI-Healthcare.How may I help you?"
     st.text_area(label =":green[AI-Healthcare]",value=output, height =100)
 else:
     output=generate_reply(user_input)
