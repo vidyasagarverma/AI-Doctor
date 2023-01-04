@@ -65,6 +65,18 @@ right: 2rem;
 </style>
 """
 st.markdown(page_bg_img, unsafe_allow_html=True)
+#sytle of text
+
+st.set_page_config(layout="wide")
+
+st.markdown("""
+<style>
+.big-font {
+    font-size:300px !important;
+    color:Green;
+}
+</style>
+""", unsafe_allow_html=True)
 
 #storing for chat
 if "history" not in st.session_state:
@@ -86,15 +98,15 @@ response=["🙋🏻‍♂️Welcome to AI-Healthcare.How may I help you?","Hi�
 if user_input in list:
     output=random.choice(response)
     #st.text_area(label ="",value=output,height=100)
-    st.text_area(label =":blue[AI-Healthcare]",value=output)
+    st.text_area(label ="<p class="big-font">AI-Healthcare</p>",value=output)
 elif user_input =="":
     output=""
     #st.text_area(label ="",value=output,height=100)
-    st.text_area(label =":blue[AI-Healthcare]",value=output)
+    st.text_area(label ="<p class="big-font">AI-Healthcare</p>",value=output)
 else:
     output=generate_reply(user_input)
     #store the output
-    st.text_area(label =":blue[AI-Healthcare]",value=output)
+    st.text_area(label ="<p class="big-font">AI-Healthcare</p>",value=output)
     
     
 for chat in st.session_state.history:
