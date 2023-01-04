@@ -71,12 +71,7 @@ if "history" not in st.session_state:
     st.session_state.history = []
 
 st.title("AI-Doctor")
-[theme]
-primaryColor="#F63366"
-backgroundColor="#FFFFFF"
-secondaryBackgroundColor="#F0F2F6"
-textColor="#262730"
-font="sans serif"
+
 
     
 def get_text():
