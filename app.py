@@ -81,7 +81,7 @@ def get_text():
     return input_text
 
 user_input =get_text()
-list=['hello','hi','Hallo','hallo','hola','Hola']
+
 if user_input:
     output=generate_reply(user_input)
     #store the output
