@@ -86,7 +86,7 @@ if user_input:
     output=generate_reply(user_input)
     #store the output
     
-    st.write('AI-Healthcare:', output)
+    st.write('AI-Healthcare:', :blue[output])
 
     
 for chat in st.session_state.history:
