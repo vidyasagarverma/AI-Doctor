@@ -70,7 +70,7 @@ st.markdown(page_bg_img, unsafe_allow_html=True)
 if "history" not in st.session_state:
     st.session_state.history = []
 
-st.title(":blue[AI-HealthCare] 👩‍⚕️🩺💉🩹🧑🏾‍⚕️🩸💊👨‍⚕️")
+st.title(":blue[AI-HealthCare] 👩‍⚕️")
 
 
     
@@ -83,12 +83,12 @@ def get_text():
 user_input =get_text()
 list=["hi","Hello","Hi"]
 if user_input in list:
-    st.write("AI-Healthcare","Welcome to AI-Healthcare.How may I help you?")
+    st.write(':green[AI-Healthcare]',"Welcome to AI-Healthcare.How may I help you?")
 else:
     output=generate_reply(user_input)
     #store the output
     
-    st.write('AI-Healthcare',output)
+    st.write(':green[AI-Healthcare]',output)
 
     
 for chat in st.session_state.history:
