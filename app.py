@@ -84,13 +84,12 @@ user_input =get_text()
 list=['hello','hi','Hallo','hallo','hola','Hola']
 if user_input in list:
     output="Welcome to AI-Healthcare. How may i help you?"
-    st.session_state.history.append({"message": user_input, "is_user": True })
-    st.session_state.history.append({"message": output, "is_user": False})
+
 else:
     output=generate_reply(user_input)
     #store the output
-    st.session_state.history.append({"message": user_input, "is_user": True })
-    st.session_state.history.append({"message": output, "is_user": False})
+st.session_state.history.append({"message": user_input, "is_user": True })
+st.session_state.history.append({"message": output, "is_user": False})
 
     
 for chat in st.session_state.history:
