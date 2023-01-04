@@ -70,18 +70,15 @@ st.markdown(page_bg_img, unsafe_allow_html=True)
 if "history" not in st.session_state:
     st.session_state.history = []
 
-st.title("Sagar-AI-Doctor")
+st.title("AI-Doctor")
 
 
 
 
 def get_text():
     my_form = st.form(key = "form1")
-    input_text=my_form.text_input("Chatbot for the Elderly and Disabled","Enter Your Name",key="placeholder")
-    if input_text<7:
-       return (f"hello {input_text}") 
-    else:
-        submit = my_form.form_submit_button(label = "Submit")
+    input_text=my_form.text_input("Chatbot for the Elderly and Disabled","Enter Your Queries",key="placeholder")
+    submit = my_form.form_submit_button(label = "Submit")
     return input_text
 
 user_input =get_text()
