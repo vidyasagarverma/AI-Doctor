@@ -72,8 +72,7 @@ if "history" not in st.session_state:
 
 st.title("AI-Doctor")
 
-#icon
-st.set_page_config(page_title="AI-DOCTOR",page_icon=img)
+
     
 def get_text():
     my_form = st.form(key = "form1")
