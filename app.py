@@ -76,7 +76,9 @@ st.title("Sagar-AI-Doctor")
 
 
 def get_text():
+    my_form = st.form(key = "form1")
     input_text=st.text_input("Chatbot for the Elderly and Disabled", key="input_text")
+    submit = my_form.form_submit_button(label = "Submit")
     return input_text
 
 user_input =get_text()
