@@ -85,7 +85,7 @@ user_input =get_text()
 if user_input:
     output=generate_reply(user_input)
     #store the output
-    st.session_state.history.append({"message": user_input, "is_user": True })
+   
     st.session_state.history.append({"message": output, "is_user": False})
 
     
