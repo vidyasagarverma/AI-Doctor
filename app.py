@@ -37,6 +37,9 @@ def generate_reply(df):
     
     message=completions.choices[0].text
     return message
+#storing for chat
+if "history" not in st.session_state:
+    st.session_state.history = []
 #background images
 img=Image.open("AI-doctor.jpg")
 
