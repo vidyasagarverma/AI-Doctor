@@ -85,11 +85,12 @@ list=["hi","Hello","Hi","Hallo","hola"]
 response=["Welcome to AI-Healthcare.How may I help you?","Hi👋Thank you for visiting us. How may I assist you?","Hi 🙋‍♀️ Welcome to AI-Healthcare,How can I help you?"]
 if user_input in list:
     output=random.choice(response)
-    st.text_area(label ="",value=output,height=None)
+    #st.text_area(label ="",value=output,height=100)
+    st.text_area(label ="",value=output)
 else:
     output=generate_reply(user_input)
     #store the output
-    st.text_area(label ="",value=output,height=None)
+    st.text_area(label ="",value=output)
     
     
 for chat in st.session_state.history:
