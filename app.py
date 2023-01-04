@@ -75,10 +75,17 @@ st.title("AI-Doctor")
 
     
 def get_text():
-    original_title = '<p style="font-family:Courier; color:Blue; font-size: 20px;">Chatbot for the Elderly and Disabled</p>'
-    st.markdown(original_title, unsafe_allow_html=True)
+
     my_form = st.form(key = "form1")
     input_text=my_form.text_input("Chatbot for the Elderly and Disabled")
+    text_input = st.text_input(
+        "Enter some text 👇",
+        label_visibility=st.session_state.visibility,
+        disabled=st.session_state.disabled,
+        placeholder=st.session_state.placeholder,
+    )
+    if text_input:
+        st.write("You entered: ", text_input)
     
     submit = my_form.form_submit_button(label = "Submit")
     return input_text
