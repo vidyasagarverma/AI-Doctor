@@ -44,7 +44,7 @@ img=Image.open("AI-doctor.jpg")
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] > .main {{
-background-image: url("https://polymerscience.com/wp-content/uploads/2019/04/Medical-Overview-Header.jpg");
+background-image: url("https://res.cloudinary.com/tremr/image/upload/c_fill,g_face,h_600,q_85,w_800/aemuul0js5uljzvmm1n7.jpg");
 background-size: cover;
 background-position: left;
 background-repeat: no-repeat;
@@ -77,7 +77,7 @@ st.title("AI-Doctor")
 
 def get_text():
     my_form = st.form(key = "form1")
-    input_text=my_form.text_input("Chatbot for the Elderly and Disabled","Enter Your Queries",key="placeholder")
+    input_text=my_form.text_input("Chatbot for the Elderly and Disabled",key="input_text")
     submit = my_form.form_submit_button(label = "Submit")
     return input_text
 
