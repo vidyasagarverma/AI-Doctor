@@ -44,7 +44,7 @@ img=Image.open("AI-doctor.jpg")
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] > .main {{
-background-image: url("https://legiit-service.s3.amazonaws.com/2ab8edb933345c598252fbc36c8b9ced/275f47bb220c23852c9c298beca0bae9.jpg");
+background-image: url("https://polymerscience.com/wp-content/uploads/2019/04/Medical-Overview-Header.jpg");
 background-size: cover;
 background-position: left;
 background-repeat: no-repeat;
