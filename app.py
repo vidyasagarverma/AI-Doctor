@@ -70,7 +70,7 @@ st.markdown(page_bg_img, unsafe_allow_html=True)
 if "history" not in st.session_state:
     st.session_state.history = []
 
-st.title("blue[AI-Doctor]")
+st.title(":blue[AI-Doctor]")
 
 
     
