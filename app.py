@@ -88,7 +88,7 @@ if user_input in list:
     #st.text_area(label ="",value=output,height=100)
     st.text_area(label =" ",value=output)
 
-if user_input=="":
+elif user_input=="":
     output=""
     #st.text_area(label ="",value=output,height=100)
     st.text_area(label =" ",value=output)
