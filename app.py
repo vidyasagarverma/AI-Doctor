@@ -87,10 +87,7 @@ if user_input in list:
     output=random.choice(response)
     #st.text_area(label ="",value=output,height=100)
     st.text_area(label =" ",value=output)
-elif user_input =="":
-    output=""
-    #st.text_area(label ="",value=output,height=100)
-    st.text_area(label =" ",value=output)
+
 else:
     output=generate_reply(user_input)
     #store the output
