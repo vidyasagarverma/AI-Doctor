@@ -78,7 +78,7 @@ def get_text():
     original_title = '<p style="font-family:Courier; color:Blue; font-size: 20px;">Chatbot for the Elderly and Disabled</p>'
     st.markdown(original_title, unsafe_allow_html=True)
     my_form = st.form(key = "form1")
-    input_text=my_form.text_input(key="input_text")
+    input_text=my_form.text_input()
     
     submit = my_form.form_submit_button(label = "Submit")
     return input_text
