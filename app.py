@@ -81,7 +81,7 @@ def get_text():
     return input_text
 
 user_input =get_text()
-if user_input=="Hi":
+if user_input="Hi":
     output="Welcome to AI-Healthcare. How may i help you?"
 else:
     output=generate_reply(user_input)
