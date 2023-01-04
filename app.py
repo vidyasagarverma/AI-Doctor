@@ -81,12 +81,12 @@ def get_text():
     return input_text
 
 user_input =get_text()
-if user_input="Hi":
+if user_input=="Hi":
     output="Welcome to AI-Healthcare. How may i help you?"
 else:
     output=generate_reply(user_input)
     #store the output
-    st.session_state.history.append({"message": user_input, "is_user": True })
+    st.session_state.history.append({"message": user_input, "is_user": False })
     st.session_state.history.append({"message": output, "is_user": False})
 
     
