@@ -71,22 +71,17 @@ if "history" not in st.session_state:
     st.session_state.history = []
 
 st.title("AI-Doctor")
-
+[theme]
+primaryColor="#F63366"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F0F2F6"
+textColor="#262730"
+font="sans serif"
 
     
 def get_text():
-
     my_form = st.form(key = "form1")
-    input_text=my_form.text_input("Chatbot for the Elderly and Disabled")
-    text_input = st.text_input(
-        "Enter some text 👇",
-        label_visibility=st.session_state.visibility,
-        disabled=st.session_state.disabled,
-        placeholder=st.session_state.placeholder,
-    )
-    if text_input:
-        st.write("You entered: ", text_input)
-    
+    input_text=my_form.text_input("Chatbot for the Elderly and Disabled")  
     submit = my_form.form_submit_button(label = "Submit")
     return input_text
 
