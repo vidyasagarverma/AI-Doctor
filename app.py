@@ -41,7 +41,7 @@ def generate_reply(df):
 if "history" not in st.session_state:
     st.session_state.history = []
 #background images
-img=Image.open("AI-doctor.jpg")
+img=Image.open("background.jpg")
 
 
 page_bg_img = f"""
