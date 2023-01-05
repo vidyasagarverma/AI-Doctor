@@ -1,1 +1,1 @@
-# chatbot-omdena
+# chatbot-using-GPT3
