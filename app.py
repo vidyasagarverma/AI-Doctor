@@ -47,7 +47,7 @@ img=Image.open("background.jpg")
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] > .main {{
-background-image: url("http://www.74211.com/wallpaper/picture_big/In-Blue-Color-Yet-Differs-in-Lightness-and-Darkness-Style-is-Simple-and-Clean-HD-Creative-Wallpaper.jpg);
+background-image: url("http://www.74211.com/wallpaper/picture_big/In-Blue-Color-Yet-Differs-in-Lightness-and-Darkness-Style-is-Simple-and-Clean-HD-Creative-Wallpaper.jpg");
 background-size: cover;
 background-position: left;
 background-repeat: no-repeat;
