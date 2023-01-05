@@ -47,7 +47,7 @@ img=Image.open("background.jpg")
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] > .main {{
-background-image: url("https://images.freecreatives.com/wp-content/uploads/2016/04/Solid-Rainbow-Color-Wallpaper.jpg");
+background-image: url("https://wallpx.com/thumb/2020/11/green-gradient-simple-minimalistic-364.jpg");
 background-size: cover;
 background-position: left;
 background-repeat: no-repeat;
