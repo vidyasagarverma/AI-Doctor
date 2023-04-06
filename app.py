@@ -47,7 +47,7 @@ img=Image.open("background.jpg")
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] > .main {{
-background-image: url("https://ibb.co/LCvsrr1");
+background-image: url("https://i.postimg.cc/DZtqMBHV/image-26.png");
 background-size: cover;
 background-position: left;
 background-repeat: no-repeat;
