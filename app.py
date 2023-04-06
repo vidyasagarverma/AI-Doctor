@@ -47,7 +47,7 @@ img=Image.open("background.jpg")
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] > .main {{
-background-image: url("https://res.cloudinary.com/tremr/image/upload/c_fill,g_face,h_600,q_85,w_800/aemuul0js5uljzvmm1n7.jpg");
+background-image: url("https://ibb.co/LCvsrr1");
 background-size: cover;
 background-position: left;
 background-repeat: no-repeat;
