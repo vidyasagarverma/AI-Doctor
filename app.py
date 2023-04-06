@@ -18,7 +18,7 @@ from PIL import Image
 
 
 
-openai.api_key =  st.secrets["api_secret"]
+openai.api_key = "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" #st.secrets["api_secret"]
 
 
 
